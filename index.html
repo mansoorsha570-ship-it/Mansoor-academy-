@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>منصور آن لائن قرآن اکیڈمی</title>
+<meta name="claude:search" content="آن لائن قرآن اور عربی زبان اکیڈمی کی ویب سائٹ کا نمونہ۔ کورسز، طریقۂ کار اور داخلہ فارم۔ Online Quran and Arabic academy landing page prototype in Urdu.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8f7;--ink:#10302e;--deep:#0e4f4a;--on:#fff;--gold:#b98a2e;--line:#c9ddd9;--card:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1f1e;--ink:#e6f1ef;--deep:#14645d;--line:#27524d;--card:#122b29;--gold:#dcb45c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1f1e;--ink:#e6f1ef;--deep:#14645d;--line:#27524d;--card:#122b29;--gold:#dcb45c;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Nastaliq Urdu',serif;line-height:2.4}
+.w{max-width:760px;margin:auto;padding:24px 20px}
+header{background:var(--deep);color:var(--on);text-align:center}
+.ayah{font-family:Amiri,serif;font-size:clamp(2rem,8vw,3.4rem);line-height:2;margin:32px 0 0;border-bottom:2px solid var(--gold);padding-bottom:12px}
+h1{font-size:1.8rem;margin:16px 0}
+h2{font-size:1.4rem;margin:8px 0}
+.btn{display:inline-block;background:var(--gold);color:#10201f;border:0;border-radius:6px;padding:6px 24px;font:700 1rem 'Noto Nastaliq Urdu',serif;line-height:2.4;text-decoration:none;cursor:pointer}
+.row{border-bottom:1px solid var(--line);padding:12px 0}
+.row h3{margin:0;font-size:1.1rem}
+.row p{margin:0}
+label{display:block;margin-top:8px}
+input,select{width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
+footer{text-align:center;border-top:1px solid var(--line)}
+.lang button{background:none;color:var(--on);border:1px solid var(--gold);border-radius:6px;padding:4px 14px;font:inherit;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:#10201f}
+html[lang=en] body,html[lang=en] .btn{font-family:Georgia,serif;line-height:1.7}
+html[lang=ar] body,html[lang=ar] .btn{font-family:Amiri,serif;line-height:1.9}
+</style>
+</head>
+<body>
+<header><div class="w">
+<nav class="lang"><button value="ur">اردو</button> <button value="en">English</button> <button value="ar">العربية</button></nav>
+<p class="ayah" lang="ar">اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</p>
+<h1>منصور آن لائن قرآن اکیڈمی</h1>
+<p>دنیا کے کسی بھی ملک سے، ماہر اساتذہ کے ساتھ قرآن اور عربی سیکھیں</p>
+<p><a class="btn" href="#join">داخلہ لیں</a></p>
+</div></header>
+<main class="w">
+<h2>ہمارے کورسز</h2>
+<div class="row"><h3>نورانی قاعدہ</h3><p>بچوں اور نئے طلبہ کے لیے حروف اور تلفظ</p></div>
+<div class="row"><h3>ناظرہ قرآن مع تجوید</h3><p>درست مخارج کے ساتھ تلاوت</p></div>
+<div class="row"><h3>عربی زبان</h3><p>بول چال، گرامر اور قرآنی عربی</p></div>
+<h2 style="margin-top:32px">پڑھائی کیسے ہوگی</h2>
+<ol>
+<li>داخلہ فارم بھریں اور اپنا کورس چنیں</li>
+<li>اپنے ملک کے وقت کے مطابق آزمائشی کلاس طے کریں</li>
+<li>اپنے استاد کے ساتھ آن لائن ویڈیو کلاس شروع کریں</li>
+</ol>
+<h2>اساتذہ کے لیے</h2>
+<p>اگر آپ قرآن یا عربی پڑھاتے ہیں تو نیچے فارم میں ”استاد“ منتخب کریں۔</p>
+<h2 id="join" style="margin-top:32px">داخلہ فارم</h2>
+<form id="f">
+<label>نام<input required></label>
+<label>ای میل<input type="email" required dir="ltr"></label>
+<label>ملک<input required></label>
+<label>میں ہوں<select><option>طالب علم</option><option>استاد</option></select></label>
+<label>کورس<select><option>نورانی قاعدہ</option><option>ناظرہ مع تجوید</option><option>عربی زبان</option></select></label>
+<p><button class="btn">فارم بھیجیں</button></p>
+<p id="msg" role="status"></p>
+</form>
+</main>
+<footer><div class="w">منصور آن لائن قرآن اکیڈمی</div></footer>
+<script>
+const T={
+'منصور آن لائن قرآن اکیڈمی':['Mansoor Online Quran Academy','أكاديمية منصور للقرآن أونلاين'],
+'دنیا کے کسی بھی ملک سے، ماہر اساتذہ کے ساتھ قرآن اور عربی سیکھیں':['Learn Quran and Arabic with skilled teachers from any country','تعلّم القرآن والعربية مع معلمين مهرة من أي بلد'],
+'داخلہ لیں':['Enroll now','سجّل الآن'],
+'ہمارے کورسز':['Our courses','دوراتنا'],
+'نورانی قاعدہ':['Noorani Qaida','القاعدة النورانية'],
+'بچوں اور نئے طلبہ کے لیے حروف اور تلفظ':['Letters and pronunciation for children and beginners','الحروف والنطق للأطفال والمبتدئين'],
+'ناظرہ قرآن مع تجوید':['Quran reading with Tajweed','تلاوة القرآن مع التجويد'],
+'درست مخارج کے ساتھ تلاوت':['Recitation with correct articulation','التلاوة بمخارج صحيحة'],
+'حفظِ قرآن':['Quran memorisation (Hifz)','حفظ القرآن'],
+'روزانہ سبق، دہرائی اور پیش رفت کا ریکارڈ':['Daily lessons, revision and progress records','درس يومي ومراجعة وسجل للتقدم'],
+'عربی زبان':['Arabic language','اللغة العربية'],
+'بول چال، گرامر اور قرآنی عربی':['Conversation, grammar and Quranic Arabic','المحادثة والنحو وعربية القرآن'],
+'پڑھائی کیسے ہوگی':['How classes work','طريقة الدراسة'],
+'داخلہ فارم بھریں اور اپنا کورس چنیں':['Fill in the form and choose your course','املأ الاستمارة واختر دورتك'],
+'اپنے ملک کے وقت کے مطابق آزمائشی کلاس طے کریں':['Book a trial class in your local time','احجز حصة تجريبية بتوقيت بلدك'],
+'اپنے استاد کے ساتھ آن لائن ویڈیو کلاس شروع کریں':['Start online video classes with your teacher','ابدأ الحصص المرئية مع معلمك'],
+'اساتذہ کے لیے':['For teachers','للمعلمين'],
+'اگر آپ قرآن یا عربی پڑھاتے ہیں تو نیچے فارم میں ”استاد“ منتخب کریں۔':['If you teach Quran or Arabic, choose “Teacher” in the form below.','إن كنت تدرّس القرآن أو العربية فاختر «معلم» في الاستمارة أدناه.'],
+'داخلہ فارم':['Enrollment form','استمارة التسجيل'],
+'نام':['Name','الاسم'],'ای میل':['Email','البريد الإلكتروني'],'ملک':['Country','البلد'],
+'میں ہوں':['I am a','أنا'],'طالب علم':['Student','طالب'],'استاد':['Teacher','معلم'],'کورس':['Course','الدورة'],
+'ناظرہ مع تجوید':['Reading with Tajweed','التلاوة مع التجويد'],'حفظ':['Hifz','الحفظ'],
+'فارم بھیجیں':['Send form','أرسل الاستمارة'],
+'یہ ابھی نمونہ ہے، آپ کی معلومات محفوظ یا ارسال نہیں ہوئیں۔':['This is a sample. Your details were not saved or sent.','هذا نموذج تجريبي، لم تُحفظ بياناتك ولم تُرسل.']};
+const N=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode,k=n.nodeValue.trim();if(T[k])N.push([n,k])}
+let L='ur';const M='یہ ابھی نمونہ ہے، آپ کی معلومات محفوظ یا ارسال نہیں ہوئیں۔';
+function set(l){L=l;const d=document.documentElement;d.lang=l;d.dir=l=='en'?'ltr':'rtl';
+N.forEach(([n,k])=>n.nodeValue=l=='ur'?k:T[k][l=='en'?0:1]);
+document.title=l=='ur'?'منصور آن لائن قرآن اکیڈمی':T['منصور آن لائن قرآن اکیڈمی'][l=='en'?0:1];
+const m=document.getElementById('msg');if(m.textContent)m.textContent=l=='ur'?M:T[M][l=='en'?0:1];
+document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.value==l));
+try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.value));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent=L=='ur'?M:T[M][L=='en'?0:1]});
+let l='ur';try{l=localStorage.getItem('lang')||'ur'}catch(e){}set(l);
+</script>
+</body>
+</html>
